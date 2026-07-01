@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6i0431/v1
+canonical_location: https://kanripo.org/bkk/KR6i0431/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 所欲致患經
+  identifiers:
+    alt_id:
+    - T17n0737
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0737.xml
+    old_id: T17n0737
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0431_000.yaml, hash: 'sha256:aef1a7425468715a7fe0e454fe6b0f0a09b3e5d5c43314f7ddc06565a96e2e7d'}
+  - {seq: 1, filename: KR6i0431_001.yaml, hash: 'sha256:3b7869f48a86e5f49369e15955dd7c945fe893e1a7161808de937640b494a5fd'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0431_001.markers.yaml, hash: 'sha256:800fbb5d8f7658491a07a33915041d354c32c495aef98e521e3e0747d60c6f2a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0431_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2327
+  label: 所欲致患經
+  type: juan
+  level: 1
+hash: sha256:34396f35c3d38b6e0844d74efca120689d78a0547e294cc213cbdd32cd350a9a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

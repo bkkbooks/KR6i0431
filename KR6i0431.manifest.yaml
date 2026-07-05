@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0431_000.yaml, hash: 'sha256:aef1a7425468715a7fe0e454fe6b0f0a09b3e5d5c43314f7ddc06565a96e2e7d'}
-  - {seq: 1, filename: KR6i0431_001.yaml, hash: 'sha256:3b7869f48a86e5f49369e15955dd7c945fe893e1a7161808de937640b494a5fd'}
+  - {seq: 1, filename: KR6i0431_001.yaml, hash: 'sha256:c7932d6b1141c8b2b03e2880680ea1e85f7399d4b870c3a456f4810b6dab42b1'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0431_001.markers.yaml, hash: 'sha256:800fbb5d8f7658491a07a33915041d354c32c495aef98e521e3e0747d60c6f2a'}
+  - {seq: 0, role: markers, filename: assets/KR6i0431_000.markers.yaml, hash: 'sha256:769cb2b4f4c4bdfe8e00edc636f23ff5d8dd60557698e09b9ec734f0f9f09ed1'}
+  - {seq: 1, role: markers, filename: assets/KR6i0431_001.markers.yaml, hash: 'sha256:faa1c5e6c94c900964477233aa5e172fe1685e4f9c75ebcc57b625d24bf9b4c0'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 所欲致患經
   type: juan
   level: 1
-hash: sha256:34396f35c3d38b6e0844d74efca120689d78a0547e294cc213cbdd32cd350a9a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:7b4adece56afd12a8c980224df8bcc0816354a040707ffdea47e4472145a7d6b

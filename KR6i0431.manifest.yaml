@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0431/v1
 canonical_location: https://kanripo.org/bkk/KR6i0431/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 所欲致患經
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0431_000.yaml, hash: 'sha256:aef1a7425468715a7fe0e454fe6b0f0a09b3e5d5c43314f7ddc06565a96e2e7d'}
-  - {seq: 1, filename: KR6i0431_001.yaml, hash: 'sha256:c7932d6b1141c8b2b03e2880680ea1e85f7399d4b870c3a456f4810b6dab42b1'}
+  - {seq: 1, filename: KR6i0431_001.yaml, hash: 'sha256:93d64501416c0acb1947a512665a8e6101930c8d702e1e991aea4104bcb08cc0'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0431_000.markers.yaml, hash: 'sha256:769cb2b4f4c4bdfe8e00edc636f23ff5d8dd60557698e09b9ec734f0f9f09ed1'}
-  - {seq: 1, role: markers, filename: assets/KR6i0431_001.markers.yaml, hash: 'sha256:faa1c5e6c94c900964477233aa5e172fe1685e4f9c75ebcc57b625d24bf9b4c0'}
+  - {seq: 1, role: markers, filename: assets/KR6i0431_001.markers.yaml, hash: 'sha256:1072b57116f6a5d1e1295336ee162119723a06c964f298118ff8fd94a8dcb9e4'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,4 +46,7 @@ table_of_contents:
   label: 所欲致患經
   type: juan
   level: 1
-hash: sha256:7b4adece56afd12a8c980224df8bcc0816354a040707ffdea47e4472145a7d6b
+hash: sha256:eb1bc39d902345c8a086175103abd946d5cd491c670670c801abb8e6beae98a8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
